@@ -1,0 +1,10 @@
+Output: Report Board Stack
+Type  : Report Board Stack
+From  : PCB Document [gcv100.PcbDoc]
+   Generated File[gc-V1.0.0 [No Variations].xls]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 10:46:24 AM On 3/2/2026

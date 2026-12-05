@@ -1,0 +1,45 @@
+D10   ROUNDED             6.693       6.693       0.000  LINE       0.000
+D11   ROUNDED             5.906       5.906       0.000  LINE       0.000
+D12   ROUNDED             8.661       8.661       0.000  LINE       0.000
+D13   ROUNDED            11.811      11.811       0.000  LINE       0.000
+D14   ROUNDED             3.937       3.937       0.000  LINE       0.000
+D15   ROUNDED             7.874       7.874       0.000  LINE       0.000
+D16   RECTANGULAR        49.213      19.685       0.000 FLASH       0.000
+D17   RECTANGULAR        24.606      78.740       0.000 FLASH       0.000
+D18   RECTANGULAR        23.622     114.173       0.000 FLASH       0.000
+D19   RECTANGULAR        24.606      71.850       0.000 FLASH       0.000
+D20   RECTANGULAR        71.850      24.606       0.000 FLASH       0.000
+D21   RECTANGULAR        19.685      49.213       0.000 FLASH       0.000
+D22   RECTANGULAR        78.740      24.606       0.000 FLASH       0.000
+D105  ROUNDED           106.299     106.299       0.000 FLASH       0.000
+D106  RECTANGULAR        51.181      51.181       0.000 FLASH     180.000
+D107  ROUNDED            51.181      51.181       0.000 FLASH       0.000
+D108  ROUNDED           125.984     125.984       0.000 FLASH       0.000
+D109  ROUNDED            25.591      25.591       0.000 FLASH       0.000
+D110  ROUNDED            86.614      45.276       0.000 FLASH      90.000
+D111  ROUNDED            82.677      43.307       0.000 FLASH      90.000
+D112  ROUNDED            15.748      15.748       0.000  LINE       0.000
+D113  ROUNDED             9.842       9.842       0.000  LINE       0.000
+D115                     90.551      90.551       0.000 FLASH     180.000
+D116                     90.551      90.551       0.000 FLASH     180.000
+D117                     90.551      90.551       0.000 FLASH     180.000
+D118                     90.551      90.551       0.000 FLASH     180.000
+D119  ROUNDED            10.630      10.630       0.000  LINE       0.000
+D120  ROUNDED             7.480       7.480       0.000  LINE       0.000
+D121  ROUNDED            98.425      98.425       0.000 FLASH       0.000
+D122  RECTANGULAR        47.244      47.244       0.000 FLASH     180.000
+D123  ROUNDED            47.244      47.244       0.000 FLASH       0.000
+D124  ROUNDED           118.110     118.110       0.000 FLASH       0.000
+D125  ROUNDED            82.677      41.339       0.000 FLASH      90.000
+D126  ROUNDED            78.740      39.370       0.000 FLASH      90.000
+D127  ROUNDED            23.622      23.622       0.000 FLASH       0.000
+D128  RECTANGULAR        49.213      39.370       0.000 FLASH       0.000
+D129  RECTANGULAR       787.402    1092.520       0.000 FLASH       0.000
+D130  ROUNDED            82.677      82.677       0.000 FLASH       0.000
+D131  ROUNDED            43.307      43.307       0.000 FLASH       0.000
+D132  ROUNDED            90.551      90.551       0.000 FLASH       0.000
+D133  ROUNDED            41.339      41.339       0.000 FLASH       0.000
+D134  ROUNDED            27.559      27.559       0.000 FLASH       0.000
+D135  RECTANGULAR       580.709     492.126       0.000 FLASH       0.000
+D136  ROUNDED            82.677      39.370       0.000 FLASH      90.000
+D137  ROUNDED            70.866      39.370       0.000 FLASH      90.000

@@ -1,0 +1,23 @@
+#useless dirs
+Project\ Outputs
+Project\ Logs
+Project Outputs for*
+sims
+
+# ignore Altium history folders
+History
+__Previews
+
+# ignore Altium generated files
+*.zip
+*.7z
+Transcode Report.txt
+*.LOG
+*.PrjPcbStructure
+*.htm
+
+# ignore temp SW
+~$*
+
+#ignore STAGE
+STAGE
