@@ -1,5 +1,9 @@
 # gc — Geiger Counter, hardware V1.0.0
 
+<p align="center">
+  <img src="docs/img/gcv100.jpg" width="600" alt="Assembled gc V1.0.0 board with SBM-20 tube and 16340 cell">
+</p>
+
 Battery-powered Geiger counter with an SBM-20 tube, a single 16340 Li-ion cell,
 USB-C charging and data, an STM32G431CBU3 MCU and a 3-digit 7-segment display.
 
